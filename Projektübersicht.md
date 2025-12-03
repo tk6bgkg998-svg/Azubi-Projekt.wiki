@@ -1,0 +1,1 @@
+Dieses Wiki enthält zusätzliche Infos über das Azubi-Projekt.
